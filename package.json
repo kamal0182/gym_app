@@ -1,0 +1,23 @@
+{
+  "name": "gym_app",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "main": "src/electron/main",
+  "scripts": {
+    "dev": "vite",
+    "electron": "electron .",
+    "start": "concurrently \"npm run dev\" \"npm run electron\"",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "vite": "^7.2.2",
+    "concurrently": "^8.2.0",
+    "electron": "^26.2.0",
+    "@vitejs/plugin-react": "^4.0.0"
+  }
+}
